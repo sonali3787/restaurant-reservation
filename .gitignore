@@ -1,0 +1,20 @@
+# Build output
+bin/
+build/
+target/
+
+# IDE files
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+
+# Local configuration and secrets
+.env
+application-local.properties
+application-local.yml
+
+# Gradle cache
+.gradle/
+**/.gradle/

@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: restaurant-reservation
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/restaurantdb?useSSL=false&serverTimezone=Asia/Kolkata
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8082
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+
+reservation:
+  cancellation-minutes-before-slot: 120
+  slots:
+    - '12:00'
+    - '13:00'
+    - '14:00'
+    - '19:00'
+    - '20:00'
+    - '21:00'
